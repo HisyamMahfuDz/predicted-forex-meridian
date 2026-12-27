@@ -1,0 +1,1 @@
+{"name":"predicted-forex-meridian","private":true,"scripts":{"bind":"node bind.mjs","bot":"node bot.mjs","test":"node ../test.mjs"},"type":"module","version":"1.0.0"}
